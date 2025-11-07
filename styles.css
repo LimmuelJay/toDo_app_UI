@@ -1,0 +1,12 @@
+html,
+body {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+.header-wrap {
+    background-color: red;
+}
